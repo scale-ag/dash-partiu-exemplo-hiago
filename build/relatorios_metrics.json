@@ -1,6 +1,6 @@
 {
-  "gerado_em": "29/11/2026 08:03",
-  "hoje": "2026-11-29",
+  "gerado_em": "30/11/2026 09:23",
+  "hoje": "2026-11-30",
   "periodo_dados": {
     "de": "2026-10-07",
     "ate": "2026-11-28"
@@ -12,6 +12,55 @@
   "ticket_medio_geral": 207.93,
   "periodos": {
     "hoje": {
+      "de": "2026-11-30",
+      "ate": "2026-11-30",
+      "total": {
+        "gasto": 0.0,
+        "impr": 0.0,
+        "cliques": 0.0,
+        "pv": 0.0,
+        "ck": 0.0,
+        "vendas": 0,
+        "fat": 0.0,
+        "cpm": null,
+        "ctr": null,
+        "cpc": null,
+        "cpv": null,
+        "cr": null,
+        "cpic": null,
+        "vischk": null,
+        "convchk": null,
+        "convlp": null,
+        "cac": null,
+        "roas": null,
+        "ticket": null
+      },
+      "ads": {
+        "gasto": 0.0,
+        "impr": 0.0,
+        "cliques": 0.0,
+        "pv": 0.0,
+        "ck": 0.0,
+        "vendas": 0,
+        "fat": 0.0,
+        "cpm": null,
+        "ctr": null,
+        "cpc": null,
+        "cpv": null,
+        "cr": null,
+        "cpic": null,
+        "vischk": null,
+        "convchk": null,
+        "convlp": null,
+        "cac": null,
+        "roas": null,
+        "ticket": null
+      },
+      "campanhas": [],
+      "top_anuncios": [],
+      "piores_anuncios": []
+    },
+    "ontem": {
       "de": "2026-11-29",
       "ate": "2026-11-29",
       "total": {
@@ -60,58 +109,9 @@
       "top_anuncios": [],
       "piores_anuncios": []
     },
-    "ontem": {
-      "de": "2026-11-28",
-      "ate": "2026-11-28",
-      "total": {
-        "gasto": 0.0,
-        "impr": 0.0,
-        "cliques": 0.0,
-        "pv": 0.0,
-        "ck": 0.0,
-        "vendas": 3,
-        "fat": 687.0,
-        "cpm": null,
-        "ctr": null,
-        "cpc": null,
-        "cpv": null,
-        "cr": null,
-        "cpic": null,
-        "vischk": null,
-        "convchk": null,
-        "convlp": null,
-        "cac": 0.0,
-        "roas": null,
-        "ticket": 229.0
-      },
-      "ads": {
-        "gasto": 0.0,
-        "impr": 0.0,
-        "cliques": 0.0,
-        "pv": 0.0,
-        "ck": 0.0,
-        "vendas": 0,
-        "fat": 0.0,
-        "cpm": null,
-        "ctr": null,
-        "cpc": null,
-        "cpv": null,
-        "cr": null,
-        "cpic": null,
-        "vischk": null,
-        "convchk": null,
-        "convlp": null,
-        "cac": null,
-        "roas": null,
-        "ticket": null
-      },
-      "campanhas": [],
-      "top_anuncios": [],
-      "piores_anuncios": []
-    },
     "3d": {
-      "de": "2026-11-27",
-      "ate": "2026-11-29",
+      "de": "2026-11-28",
+      "ate": "2026-11-30",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
@@ -159,16 +159,16 @@
       "piores_anuncios": []
     },
     "7d": {
-      "de": "2026-11-23",
-      "ate": "2026-11-29",
+      "de": "2026-11-24",
+      "ate": "2026-11-30",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
         "cliques": 0.0,
         "pv": 0.0,
         "ck": 0.0,
-        "vendas": 12,
-        "fat": 2751.31,
+        "vendas": 10,
+        "fat": 2293.31,
         "cpm": null,
         "ctr": null,
         "cpc": null,
@@ -180,7 +180,7 @@
         "convlp": null,
         "cac": 0.0,
         "roas": null,
-        "ticket": 229.28
+        "ticket": 229.33
       },
       "ads": {
         "gasto": 0.0,
@@ -231,16 +231,16 @@
       "piores_anuncios": []
     },
     "14d": {
-      "de": "2026-11-16",
-      "ate": "2026-11-29",
+      "de": "2026-11-17",
+      "ate": "2026-11-30",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
         "cliques": 0.0,
         "pv": 0.0,
         "ck": 0.0,
-        "vendas": 19,
-        "fat": 4354.31,
+        "vendas": 18,
+        "fat": 4125.31,
         "cpm": null,
         "ctr": null,
         "cpc": null,
@@ -252,7 +252,7 @@
         "convlp": null,
         "cac": 0.0,
         "roas": null,
-        "ticket": 229.17
+        "ticket": 229.18
       },
       "ads": {
         "gasto": 0.0,
@@ -303,16 +303,16 @@
       "piores_anuncios": []
     },
     "30d": {
-      "de": "2026-10-31",
-      "ate": "2026-11-29",
+      "de": "2026-11-01",
+      "ate": "2026-11-30",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
         "cliques": 0.0,
         "pv": 0.0,
-        "ck": 10.0,
-        "vendas": 45,
-        "fat": 10312.71,
+        "ck": 6.0,
+        "vendas": 43,
+        "fat": 9854.71,
         "cpm": null,
         "ctr": null,
         "cpc": null,
@@ -320,20 +320,20 @@
         "cr": null,
         "cpic": 0.0,
         "vischk": null,
-        "convchk": 0.6,
+        "convchk": 0.8333,
         "convlp": null,
         "cac": 0.0,
         "roas": null,
-        "ticket": 229.17
+        "ticket": 229.18
       },
       "ads": {
         "gasto": 0.0,
         "impr": 0.0,
         "cliques": 0.0,
         "pv": 0.0,
-        "ck": 10.0,
-        "vendas": 6,
-        "fat": 1378.4,
+        "ck": 6.0,
+        "vendas": 5,
+        "fat": 1149.4,
         "cpm": null,
         "ctr": null,
         "cpc": null,
@@ -341,11 +341,11 @@
         "cr": null,
         "cpic": 0.0,
         "vischk": null,
-        "convchk": 0.6,
+        "convchk": 0.8333,
         "convlp": null,
         "cac": 0.0,
         "roas": null,
-        "ticket": 229.73
+        "ticket": 229.88
       },
       "campanhas": [
         {
@@ -354,9 +354,9 @@
           "impr": 0.0,
           "cliques": 0.0,
           "pv": 0.0,
-          "ck": 10.0,
-          "vendas": 5,
-          "fat": 1149.4,
+          "ck": 6.0,
+          "vendas": 4,
+          "fat": 920.4,
           "cpm": null,
           "ctr": null,
           "cpc": null,
@@ -364,11 +364,11 @@
           "cr": null,
           "cpic": 0.0,
           "vischk": null,
-          "convchk": 0.5,
+          "convchk": 0.6667,
           "convlp": null,
           "cac": 0.0,
           "roas": null,
-          "ticket": 229.88
+          "ticket": 230.1
         },
         {
           "nome": "W-13S | E4-VEN | P2-FRIO | VND | CBO | 2026-10-27 | - Top ADS",
@@ -442,7 +442,7 @@
     },
     "mes": {
       "de": "2026-11-01",
-      "ate": "2026-11-29",
+      "ate": "2026-11-30",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
